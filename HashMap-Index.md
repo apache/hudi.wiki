@@ -56,12 +56,15 @@ As long as the hashmaps are stamped with the commits, we should be able to rollb
 
 ## Open questions 
 
-**Q:** Given our key and value is fixed length (100 bytes total), would a more simpler implementation work better? 
-**A: **
+**Q:** Given our key and value is fixed length (100 bytes total), would a more simpler implementation work better?
+
+**A:**
 
 **Q:** Do we still need to introduce a notion of caching? How effective is the caching on Filesystem? 
-**A: ** From numbers above, it feels like caching can significantly speed up things for lookups and give back a lot of time for compactions. 
+
+**A:** From numbers above, it feels like caching can significantly speed up things for lookups and give back a lot of time for compactions. 
 
 **Q:** Should the hashmap be sorted, would it help us take advantage of key ranges? 
+
 **A:** With uuid based keys, it does not matter. But if the recordKey is timebased, we can significantly cut down comparisions. So we should do it if possible. 
  
