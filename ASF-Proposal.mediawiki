@@ -131,7 +131,7 @@ We prefer to use the Apache gitbox integration to sync Github & Apache infrastru
 * Jiale Tan (jiale dot tan at vungle dot com)
 
 
-'''Sponsors'''
+=='''Sponsors'''==
 * Vinoth Chandar (Uber)
 * Nishith Agarwal (Uber)
 * Prasanna Rajaperumal (Snowflake)
@@ -140,13 +140,13 @@ We prefer to use the Apache gitbox integration to sync Github & Apache infrastru
 * Jiale Tan (Vungle)
 
 
-* '''Champion:'''
+=='''Champion:'''==
 Zheng Shao (zshao at apache dot org, Apache Hadoop PMC Member)
 
 
-* '''Nominated Mentors:'''
+=='''Nominated Mentors:'''==
 <todo>
 
-* '''Sponsoring Entity''':
+=='''Sponsoring Entity''':==
 
 the Incubator PMC
