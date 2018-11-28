@@ -132,19 +132,13 @@ We prefer to use the Apache gitbox integration to sync Github & Apache infrastru
 
 
 '''Sponsors'''
+* Vinoth Chandar (Uber)
+* Nishith Agarwal (Uber)
+* Prasanna Rajaperumal (Snowflake)
+* Zeeshan Qureshi (Shopify)
+* Anbu Cheeralan (DoubleVerify)
+* Jiale Tan (Vungle)
 
-Little bit of a controversial subject. Committers at Apache are individuals and work here on their own behalf. They are judged on their merits not their
-affiliations. However, in the spirit of full disclosure, it is useful for any current affiliations which may effect the perceived independence of the initial committers to be listed openly at the
-start.
-
-For example, those in salaried positions whose job is to work on the project should list their affiliation. Having this list helps to judge how much diversity exists in the initial list and
-so how much work there is to do.
-
-This is best done in a separate section away from the committers list.
-
-Only the affiliations of committers on the initial bootstrap list are relevant. These
-committers have not been added by the usual meritocratic process. It is strongly recommended that the once a project is bootstrapped, developers are judged by their contributions and not by their
-background. This list should not be maintained after the bootstrap has been completed.
 
 * '''Champion:'''
 Zheng Shao (zshao at apache dot org, Apache Hadoop PMC Member)
