@@ -116,7 +116,7 @@ No cryptographic libraries used
 
 
 == '''Git Repositories:'''==
- Git is the preferred source control system: git://git.apache.org/incubator-hudi
+Git is the preferred source control system: git://git.apache.org/incubator-hudi
 
 == '''Issue Tracking:'''==
 We prefer to use the Apache gitbox integration to sync Github & Apache infrastructure, and rely on Github issues & pull requests for community engagement. If this is not possible, then we prefer JIRA: Hudi (HUDI)
