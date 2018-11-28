@@ -84,8 +84,7 @@ We are committed to open collaboration with such Apache projects and incorporate
 This proposal is not for the purpose of generating publicity. We have already been doing talks/meetups independently that have helped us build our community. We are drawn towards Apache as a potential way of ensuring that our open source community management is successful early on so  hudi can evolve into a broadly accepted--and used--method of managing data on Hadoop.
 
 = '''Documentation''' =
-
- [1] Detailed documentation can be found at https://uber.github.io/hudi/ 
+[1] Detailed documentation can be found at https://uber.github.io/hudi/ 
 
 
 =='''Initial Source'''==
@@ -147,13 +146,13 @@ Only the affiliations of committers on the initial bootstrap list are relevant. 
 committers have not been added by the usual meritocratic process. It is strongly recommended that the once a project is bootstrapped, developers are judged by their contributions and not by their
 background. This list should not be maintained after the bootstrap has been completed.
 
- * '''Champion:'''
- Zheng Shao (zshao at apache dot org, Apache Hadoop PMC Member)
+* '''Champion:'''
+Zheng Shao (zshao at apache dot org, Apache Hadoop PMC Member)
 
 
- * '''Nominated Mentors:'''
- <todo>
+* '''Nominated Mentors:'''
+<todo>
 
- * '''Sponsoring Entity''':
+* '''Sponsoring Entity''':
 
- the Incubator PMC
+the Incubator PMC
