@@ -20,7 +20,6 @@ Hudi takes a hybrid approach. Instead of moving vast amounts of batch data to st
 
 Hudi was originally developed at Uber (original name “Hoodie”) to address such broad inefficiencies in ingest & ETL & ML pipelines across Uber’s data ecosystem that required the upsert & incremental consumption primitives supported by Hudi.
 
-
 === Rationale ===
 
 We truly believe the capabilities supported by Hudi would be increasingly useful for big-data ecosystems, as data volumes & need for faster data continue to increase. A detailed description of target use-cases can be found at https://uber.github.io/hudi/use_cases.html. 
@@ -55,7 +54,6 @@ Hudi is designed as a general purpose analytical storage abstraction that integr
 
 === Known Risks ===
 
-
 * '''Orphaned products''':
 
 The risk of abandonment of Hudi is low. It is used in production at Uber for petabytes of data and other companies (mentioned in community section) are either evaluating or in the early testing stage for production use. Uber is committed to further development of the project and invest resources towards the Apache processes & building the community, during incubation period.
@@ -85,184 +83,54 @@ We are committed to open collaboration with such Apache projects and incorporate
 
 This proposal is not for the purpose of generating publicity. We have already been doing talks/meetups independently that have helped us build our community. We are drawn towards Apache as a potential way of ensuring that our open source community management is successful early on so  hudi can evolve into a broadly accepted--and used--method of managing data on Hadoop.
 
+= '''Documentation''' =
 
-'''Documentation'''
+ [1] Detailed documentation can be found at https://uber.github.io/hudi/ 
 
-References to further reading material.
 
+=='''Initial Source'''==
 
-Examples (Heraldry):
-  [1] Information on Yadis can be found at:
-    http://yadis.org
+The codebase is currently hosted on Github: https://github.com/uber/hudi . During incubation, the codebase will be migrated to an Apache infrastructure. The source code already has an Apache 2.0 licensed.
 
-http://www.openidenabled.com
+=='''Source and Intellectual Property Submission Plan'''==
 
-  [2] Information on OpenID can be found at:
-    http://www.openid.net
-    http://www.openidenabled.com
+Current code is Apache 2.0 licensed and the copyright is assigned to Uber. If the project enters incubator, Uber will transfer the source code & trademark ownership to ASF via a Software Grant Agreement
 
-  The mailing list for both OpenID and Yadis is located
-at:
-    http://lists.danga.com/mailman/listinfo/yadis
-  ...
+=='''External Dependencies''':==
 
-'''Initial Source'''
+<todo> 
 
-Describes the origin of the proposed code base. If the initial code arrives from more than one source,
-this is the right place to outline the different histories.
+=='''Cryptography'''==
 
-If there is no initial source, note that here.
+No cryptographic libraries used
 
 
-Example (Heraldry):
-  OpenID has been in development since the summer of 2005. It
-currently
-  has an active community (over 15 million enabled accounts) and
-  libraries in a variety of languages. Additionally it is supported by
-  LiveJournal.com and is continuing to gain
-traction in the Open
-  Source Community.
+='''Required Resources''':=
 
-  Yadis has been in development since late 2005 and the specification
-  has not changed since early 2006. Like OpenID, it has libraries in
-  various
-languages and there is a large overlap between the two
-  communities. The specification is...
+== '''Mailing lists:''' ==
 
+* private@hudi.incubator.apache.org (with moderated subscriptions)
+* dev@hudi.incubator.apache.org
+* commits@hudi.incubator.apache.org
+* user@hudi.incubator.apache.org
 
-'''Source and Intellectual Property Submission Plan'''
 
-Complex proposals (typically
-involving multiple code bases) may find it useful to draw up an initial plan for the submission of the code here. Demonstrate that the proposal is practical.
+== '''Git Repositories:'''==
+ Git is the preferred source control system: git://git.apache.org/incubator-hudi
 
+== '''Issue Tracking:'''==
+We prefer to use the Apache gitbox integration to sync Github & Apache infrastructure, and rely on Github issues & pull requests for community engagement. If this is not possible, then we prefer JIRA: Hudi (HUDI)
 
-Example (Heraldry):
-  * The OpenID
-specification and content on openid.net from Brad
-    Fitzpatrick of Six Apart, Ltd. and David Recordon of VeriSign,
-    Inc.
-  * The domains openid.net and yadis.org from Brad Fitzpatrick of
 
-Six Apart, Ltd. and Johannes Ernst of NetMesh, Inc.
-  * OpenID libraries in Python, Ruby, Perl, PHP, and C# from JanRain,
-    Inc.
-    ...
-  * Yadis conformance test suite from NetMesh and
-VeriSign, Inc.
+=='''Initial Committers'''==
 
-  We will also be soliciting contributions of further plugins and
-  patches to various pieces of Open Source software.
+* Vinoth Chandar ( vinoth at uber dot com)
+* Prasanna Rajaperumal (prasanna dot raj at gmail dot com)
+* Zeeshan Qureshi (zeeshan dot qureshi at shopify dot com)
+* Nishith Agarwal (nagarwal at uber dot com)
+* Anbu Cheeralan (alunarbeach at gmail dot com)
+* Jiale Tan (jiale dot tan at vungle dot com)
 
-'''External Dependencies''':
-
- External
-dependencies for the initial source is important. Only some external dependencies are allowed by Apache policy. These restrictions are (to some extent) initially relaxed for projects under
-incubation.
-
- If the initial source has dependencies which would prevent graduation then this is the right place to indicate how these issues will be resolved.
-
-
- Example (CeltiXfire):
-   The
-dependencies all have Apache compatible licenses. These include
-   BSD, CDDL, CPL, MPL and MIT licensed dependencies.
-
-'''Cryptography'''
-
-If the proposal involves cryptographic code either
-directly or indirectly, Apache needs to know so that the relevant paperwork can be obtained.
-
-'''Required Resources''':
-
- * '''Mailing lists:'''
-
- The minimum required lists are
-private@{podling}.incubator.apache.org (for confidential PPMC discussions) and dev@{podling}.incubator.apache.org lists. Note that projects historically misnamed the private list pmc. To avoid
-confusion over appropriate usage it was resolved that all such lists be renamed.
-
- If this project is new to open source, then starting with these minimum lists is the best approach. The initial
-focus needs to be on recruiting new developers. Early adopters are potential developers. As momentum is gained, the community may decide to create commit and user lists as they become necessary.
-
-
-Existing open source projects moving to Apache will probably want to adopt the same mailing list set up here as they have already. However, there is no necessity that all mailing lists be created
-during bootstrapping. New mailing lists can be added by a VOTE on the Podling list.
-
- By default, commits for {podling} will be emailed to commits@{podling}.incubator.apache.org. It is therefore
-recommended that this naming convention is adopted.
-
- Mailing list options are described at greater length elsewhere.
-
-
- Example (Beehive):
-   * private@beehive.incubator.apache.org (with
-moderated subscriptions)
-   * dev@beehive.incubator.apache.org
-   * commits@beehive.incubator.apache.org
-
-
- * '''Subversion Directory:'''
-
- It is conventional to use all lower case,
-dash-separated (-) directory names. The directory should be within the incubator directory space (http://svn.apache.org/repos/asf/incubator).
-
-
-         Example (OpenJPA):
-
-https://svn.apache.org/repos/asf/incubator/openjpa
-
-
-
- * '''Git Repositories:'''
-  It is conventional to use all lower case, dash-separated (-) repository names. The repository should be
-prefixed with incubator and later renamed assuming the project is promoted to a TLP.
-
-
-              Example (Blur):
-
-https://git-wip-us.apache.org/repos/asf/incubator-blur.git
-
-
- * '''Issue Tracking:'''
-
- Apache runs JIRA and Bugzilla. Choose one. Indicate the name by which project should be known in the
-issue tracking system.
-
-
- Example (OpenJPA):
-   JIRA Open-JPA (OPEN-JPA)
-
-
- * '''Other Resources:'''
-
- Describe here any other special infrastructure requirements necessary for the
-proposal. Note that the infrastructure team usually requires a compelling argument before new services are allowed on core hardware. Most proposals should not require this section.
-
- Most standard
-resources not covered above (such as continuous integration) should be added after bootstrapping. The infrastructure documentation explains the process.
-
-
-'''Initial Committers'''
-
-List of
-committers (stating name and an email address) used to bootstrap the community. Mark each which has submitted a contributor license agreement (CLA). Existing committers should use their apache.org
-email address (since they require only appropriate karma). Others should use the email address that is (or will be) on the CLA. That makes it easy to match CLAs with proposed committers to the
-project.
-
-It is a good idea to submit CLAs at the same time as the proposal. Nothing is lost by having a CLA on file at Apache but processing may take some time.
-
-Note this and this. Consider
-creating a separate section where interested developers can express an interest (and possibly leave a brief introduction) or ask them to post to the general list.
-
-
-Example (OpenJPA):
-  Abe White
-(awhite at bea dot com)
-  Marc Prud'hommeaux (mprudhom at bea dot com)
-  Patrick Linskey (plinskey at bea dot com)
-  ...
-  Geir Magnusson Jr (geirm at apache dot org) *
-  Craig Russell (clr at
-apache dot org) *
 
 '''Sponsors'''
 
@@ -280,31 +148,12 @@ committers have not been added by the usual meritocratic process. It is strongly
 background. This list should not be maintained after the bootstrap has been completed.
 
  * '''Champion:'''
-  The Champion is a person already associated with Apache who leads the proposal
-process. It is common - but not necessary - for the Champion to also be proposed as a Mentor.
+ Zheng Shao (zshao at apache dot org, Apache Hadoop PMC Member)
 
-  A Champion should be found while the proposal is still being formulated. Their role is to help
-formulate the proposal and work with you to resolve comments and questions put forth by the IPMC while reviewing the proposal.
 
  * '''Nominated Mentors:'''
-
-Lists eligible (and willing)
-individuals nominated as Mentors [definition] for the candidate.
-
-Three Mentors gives a quorum and allows a Podling more autonomy from the Incubator PMC, so the current consensus is that three
-Mentors is a good number. Any experienced Apache community member can provide informal mentorship anyway, what's important is to make sure the podling has enough regularly available mentors to
-progress smoothly. There is no restriction on the number of mentors, formal or informal, a Podling may have.
-
+ <todo>
 
  * '''Sponsoring Entity''':
-  The Sponsor is the organizational unit within
-Apache taking responsibility for this proposal. The sponsoring entity can be:
 
-  - the Apache Board
-  - the Incubator
-  - another Apache project
-  The PMC for the appropriate project will decide
-whether to sponsor (by a vote). Unless there are strong links to an existing Apache project, it is recommended that the proposal asks that the Incubator for sponsorship.
-
-  Note that the final
-destination within the Apache organizational structure will be decided upon graduation.
+ the Incubator PMC
