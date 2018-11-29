@@ -99,24 +99,36 @@ Current code is Apache 2.0 licensed and the copyright is assigned to Uber. If th
 
 Non apache dependencies are listed below 
 
-* gson ()
-* junit ()
-* jcommander ()
-* log4j ()
-* joda-time ()
-* guava ()
-* commons-logging ()
-* commons-io ()
-* parquet-(hadoop/hive)-bundle ()
-* parquet-avro ()
-* dropwizard metrics ()
-* xerces ()
-* xalan ()
-* commons-dbcp ()
-* slf4j ()
-* jackson ()
-* mockito ()
-* kryo () 
+* JCommander (1.48) Apache-2.0
+* Kryo (4.0.0) BSD-2-Clause
+* Kryo (2.21) BSD-3-Clause
+* Jackson-annotations (2.6.4) Apache-2.0
+* Jackson-annotations (2.6.5) Apache-2.0
+* jackson-databind (2.6.4) Apache-2.0
+* jackson-databind (2.6.5) Apache-2.0
+* Jackson datatype: Guava (2.9.4) Apache-2.0
+* docker-java (3.1.0-rc-3) Apache-2.0
+* Guava: Google Core Libraries for Java (20.0) Apache-2.0
+* bijection-avro (0.9.2) Apache-2.0
+* com.twitter.common:objectsize (0.0.12) Apache-2.0
+* Ascii Table (0.2.5) Apache-2.0
+* config (3.0.0) Apache-2.0
+* utils (3.0.0) Apache-2.0
+* kafka-avro-serializer (3.0.0) Apache-2.0
+* kafka-schema-registry-client (3.0.0) Apache-2.0
+* Metrics Core (3.1.1) Apache-2.0
+* Graphite Integration for Metrics (3.1.1) Apache-2.0
+* Joda-Time (2.9.6) Apache-2.0
+* JUnit CPL-1.0 
+* Awaitility (3.1.2) Apache-2.0
+* jersey-connectors-apache (2.17) GPL-2.0-only CDDL-1.0
+* jersey-container-servlet-core (2.17) GPL-2.0-only CDDL-1.0
+* jersey-core-server (2.17) GPL-2.0-only CDDL-1.0
+* htrace-core (3.0.4) Apache-2.0
+* Mockito (1.10.19) MIT
+* scalatest (3.0.1) Apache-2.0
+* Spring Shell (1.2.0.RELEASE) Apache-2.0
+
 
 All of them are Apache compatible
 
