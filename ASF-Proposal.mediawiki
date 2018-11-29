@@ -97,7 +97,28 @@ Current code is Apache 2.0 licensed and the copyright is assigned to Uber. If th
 
 =='''External Dependencies''':==
 
-<todo> 
+Non apache dependencies are listed below 
+
+* gson ()
+* junit ()
+* jcommander ()
+* log4j ()
+* joda-time ()
+* guava ()
+* commons-logging ()
+* commons-io ()
+* parquet-(hadoop/hive)-bundle ()
+* parquet-avro ()
+* dropwizard metrics ()
+* xerces ()
+* xalan ()
+* commons-dbcp ()
+* slf4j ()
+* jackson ()
+* mockito ()
+* kryo () 
+
+All of them are Apache compatible
 
 =='''Cryptography'''==
 
