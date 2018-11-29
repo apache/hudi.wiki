@@ -60,7 +60,7 @@ The risk of abandonment of Hudi is low. It is used in production at Uber for pet
 
 * '''Inexperience with Open Source:'''
 
-Even though the initial committers are new to the Apache world, some have considerable open source experience (e.g: Vinoth Chandar [via Linkedin voldemort & other open source projects], Prasanna Rajaperumal [via Cloudera experience]). We have been successfully managing the current open source community answering questions and taking feedback already. Moreover, we hope to obtain guidance and mentorship from current ASF members to help us succeed with the incubation. 
+Even though the initial committers are new to the Apache world, some have considerable open source experience - Vinoth Chandar (Linkedin voldemort, Chromium), Prasanna Rajaperumal (Cloudera experience), Zeeshan Qureshi (Chromium) & Balaji Varadarajan (Linkedin Databus). We have been successfully managing the current open source community answering questions and taking feedback already. Moreover, we hope to obtain guidance and mentorship from current ASF members to help us succeed with the incubation. 
 
 * '''Length of Incubation:'''
 
@@ -145,9 +145,10 @@ We prefer to use the Apache gitbox integration to sync Github & Apache infrastru
 =='''Initial Committers'''==
 
 * Vinoth Chandar ( vinoth at uber dot com)
+* Nishith Agarwal (nagarwal at uber dot com)
+* Balaji Varadarajan (varadarb at uber dot com)
 * Prasanna Rajaperumal (prasanna dot raj at gmail dot com)
 * Zeeshan Qureshi (zeeshan dot qureshi at shopify dot com)
-* Nishith Agarwal (nagarwal at uber dot com)
 * Anbu Cheeralan (alunarbeach at gmail dot com)
 * Jiale Tan (jiale dot tan at vungle dot com)
 
@@ -155,6 +156,7 @@ We prefer to use the Apache gitbox integration to sync Github & Apache infrastru
 =='''Sponsors'''==
 * Vinoth Chandar (Uber)
 * Nishith Agarwal (Uber)
+* Balaji Varadarajan (Uber)
 * Prasanna Rajaperumal (Snowflake)
 * Zeeshan Qureshi (Shopify)
 * Anbu Cheeralan (DoubleVerify)
