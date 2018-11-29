@@ -181,8 +181,8 @@ Zheng Shao (zshao at apache dot org, Apache Hadoop PMC Member)
 
 =='''Nominated Mentors:'''==
 
-Julien Le Dem (julien at apache dot org)
-Kishore Gopalakrishna (kishoreg at apache dot org)
+* Julien Le Dem (julien at apache dot org)
+* Kishore Gopalakrishna (kishoreg at apache dot org)
 
 
 =='''Sponsoring Entity''':==
