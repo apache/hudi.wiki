@@ -185,6 +185,7 @@ Zheng Shao (zshao at apache dot org, Apache Hadoop PMC Member)
 * Julien Le Dem (julien at apache dot org)
 * Kishore Gopalakrishna (kishoreg at apache dot org)
 
+We hope to find a third mentor during the incubation process
 
 =='''Sponsoring Entity''':==
 
