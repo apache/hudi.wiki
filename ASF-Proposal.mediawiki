@@ -1,5 +1,5 @@
 = Abstract =
-Hudi is a big-data storage library, that provides atomic upserts and incremental data consumption.
+Hudi is a big-data storage library, that provides atomic upserts and incremental data streams.
 
 Hudi manages data stored in Apache Hadoop and other API compatible distributed file systems/cloud stores. 
 
@@ -7,7 +7,7 @@ Hudi manages data stored in Apache Hadoop and other API compatible distributed f
 
 Hudi provides the ability to atomically upsert datasets with new values in near-real time, making data available quickly to existing query engines like Apache Hive, Apache Spark, & Presto. Additionally, Hudi provides a sequence of changes to a dataset from a given point-in-time to enable incremental data pipelines that yield greater efficiency & latency than their typical batch counterparts. By carefully managing number of files & sizes, Hudi greatly aids both query engines (e.g: always providing well-sized files) and underlying storage (e.g: HDFS NameNode memory consumption). 
 
-Hudi is largely implemented as a Apache Spark library that reads/writes data from/to Hadoop compatible filesystem. SQL queries on Hudi datasets are supported via specialized Apache Hadoop input formats, that understand Hudi’s storage layout. Currently, Hudi manages datasets using a combination of Apache Parquet & Apache Avro file/serialization formats.
+Hudi is largely implemented as an Apache Spark library that reads/writes data from/to Hadoop compatible filesystem. SQL queries on Hudi datasets are supported via specialized Apache Hadoop input formats, that understand Hudi’s storage layout. Currently, Hudi manages datasets using a combination of Apache Parquet & Apache Avro file/serialization formats.
 
 
 === Background ===
@@ -56,7 +56,7 @@ Hudi is designed as a general purpose analytical storage abstraction that integr
 
 * '''Orphaned products''':
 
-The risk of abandonment of Hudi is low. It is used in production at Uber for petabytes of data and other companies (mentioned in community section) are either evaluating or in the early testing stage for production use. Uber is committed to further development of the project and invest resources towards the Apache processes & building the community, during incubation period.
+The risk of abandonment of Hudi is low. It is used in production at Uber for petabytes of data and other companies (mentioned in community section) are either evaluating or in the early stage for production use. Uber is committed to further development of the project and invest resources towards the Apache processes & building the community, during incubation period.
 
 * '''Inexperience with Open Source:'''
 
