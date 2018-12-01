@@ -76,7 +76,8 @@ Both the current committers & early contributors have several years of core expe
 
 * '''Relationships with Other Apache Products:'''
 
-To the best of our knowledge, there are no direct competing projects with Hudi that offer the same feature set. However, some projects share common goals and technical elements. A detailed description that compares Hudi with similar technologies and analyzes their trade-offs  can be found at https://uber.github.io/hudi/comparison.html.
+To the best of our knowledge, there are no direct competing projects with Hudi that offer all of the feature set namely - upserts, incremental streams, efficient storage/file management, snapshot isolation/rollbacks - in a coherent way. However, some projects share common goals and technical elements and we will highlight them here. Hive ACID/Kudu both offer upsert capabilities without storage management/incremental streams. The recent Iceberg project offers similar snapshot isolation/rollbacks, but not upserts or other data plane features. A detailed comparison with their trade-offs can be found at https://uber.github.io/hudi/comparison.html.
+
 We are committed to open collaboration with such Apache projects and incorporate changes to Hudi or contribute patches to other projects, with the goal of making it easier for the community at large, to adopt these open source technologies.
 
 * '''A Excessive Fascination with the Apache Brand:'''
