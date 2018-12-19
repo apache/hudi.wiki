@@ -173,11 +173,10 @@ We prefer to use the Apache gitbox integration to sync Github & Apache infrastru
 * Prasanna Rajaperumal (Snowflake)
 * Zeeshan Qureshi (Shopify)
 * Anbu Cheeralan (DoubleVerify)
-* Jiale Tan (Vungle)
 
 
 =='''Champion:'''==
-Zheng Shao (zshao at apache dot org, Apache Hadoop PMC Member)
+Julien Le Dem (julien at apache dot org)
 
 
 =='''Nominated Mentors:'''==
