@@ -163,7 +163,6 @@ We prefer to use the Apache gitbox integration to sync Github & Apache infrastru
 * Prasanna Rajaperumal (prasanna dot raj at gmail dot com)
 * Zeeshan Qureshi (zeeshan dot qureshi at shopify dot com)
 * Anbu Cheeralan (alunarbeach at gmail dot com)
-* Jiale Tan (jiale dot tan at vungle dot com)
 
 
 =='''Sponsors'''==
