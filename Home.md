@@ -1,5 +1,1 @@
-Welcome to the hoodie wiki!
-
-This page serves to host finalized design documents, going forward! 
-
-Actual documentation sits on https://uber.github.io/hudi 
+Apache Hudi Wiki lives on the ASF [cwiki](https://cwiki.apache.org/confluence/display/HUDI/Apache+Hudi?src=sidebar)
